@@ -6,7 +6,8 @@ from io import BytesIO
 from PIL import Image
 
 BASE_DIR = "/Users/shameelabid/MyWork/Guess Games/guess_games_data"
-FILE_NAME = "event_allLevelDetails_v2.json"
+FILE_NAME = "allLevelDetails_v2.json"
+FILTER = "New Mobile Games"
 
 # ==========================================
 # ENTER YOUR SERPER.DEV API KEY HERE
@@ -16,7 +17,8 @@ API_KEY = "663a70b97d4891afcc36326702d68336af374ad3"
 
 def download_image_from_serper(app_name, save_path):
         
-    query = f"{app_name} gameplay screenshot"
+    # Use quotes around the movie name for exact match, and negative operators to exclude posters/titles.
+    query = f'"{app_name}" Mobile games gameplay screenshot -poster -banner -title -text -cover'
     print(f"Searching Web (Serper/Google Images) for: {query}")
     
     url = "https://google.serper.dev/images"
@@ -77,6 +79,9 @@ def main():
     failed_images = []
         
     for item in data:
+        if FILTER and item.get("type") != FILTER:
+            continue
+            
         is_text = item.get("is_text", False)
         if is_text:
             continue

@@ -6,7 +6,8 @@
         "cost": 0,
         "star": 0,
         "cover": 0,
-        "is_star": true
+        "is_star": true,
+        "type_des": "Special event packs featuring Game of the Year and award-winning titles!"
     },
     {
         "name": "Best of 2010s",

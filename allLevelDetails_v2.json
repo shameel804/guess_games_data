@@ -6,7 +6,9 @@
         "cost": 0,
         "star": 0,
         "cover": 0,
-        "is_star": true
+        "is_star": true,
+        "des": "Guess the mobile game from the image! Tap the letters below to spell its name.",
+        "type_des": "Classic and popular mobile games! Start with Mobile 1 (free) and earn stars to unlock more packs."
     },
     {
         "name": "Mobile 2",
@@ -15,7 +17,8 @@
         "cost": 150,
         "star": 17,
         "cover": 0,
-        "is_star": true
+        "is_star": true,
+        "des": "Guess the mobile game from the image! Tap the letters below to spell its name."
     },
     {
         "name": "Mobile 3",
@@ -24,7 +27,8 @@
         "cost": 150,
         "star": 26,
         "cover": 0,
-        "is_star": true
+        "is_star": true,
+        "des": "Guess the mobile game from the image! Tap the letters below to spell its name."
     },
     {
         "name": "Mobile 4",
@@ -33,7 +37,8 @@
         "cost": 150,
         "star": 48,
         "cover": 0,
-        "is_star": true
+        "is_star": true,
+        "des": "Guess the mobile game from the image! Tap the letters below to spell its name."
     },
     {
         "name": "Mobile 5",
@@ -42,7 +47,89 @@
         "cost": 175,
         "star": 58,
         "cover": 0,
-        "is_star": true
+        "is_star": true,
+        "des": "Guess the mobile game from the image! Tap the letters below to spell its name."
+    },
+    {
+        "name": "Mobile 6",
+        "type": "Mobile Games",
+        "lvls": 20,
+        "cost": 175,
+        "star": 75,
+        "cover": 0,
+        "is_star": true,
+        "des": "Guess the newer mobile game from the image! Tap the letters below to spell its name.",
+        "type_des": "Newer mobile hits! Earn stars in free packs or use coins to unlock these packs."
+    },
+    {
+        "name": "Mobile 7",
+        "type": "Mobile Games",
+        "lvls": 20,
+        "cost": 175,
+        "star": 92,
+        "cover": 0,
+        "is_star": true,
+        "des": "Guess the newer mobile game from the image! Tap the letters below to spell its name."
+    },
+    {
+        "name": "Mobile 8",
+        "type": "Mobile Games",
+        "lvls": 20,
+        "cost": 175,
+        "star": 109,
+        "cover": 0,
+        "is_star": true,
+        "des": "Guess the newer mobile game from the image! Tap the letters below to spell its name."
+    },
+    {
+        "name": "Mobile 9",
+        "type": "Mobile Games",
+        "lvls": 20,
+        "cost": 175,
+        "star": 126,
+        "cover": 0,
+        "is_star": true,
+        "des": "Guess the newer mobile game from the image! Tap the letters below to spell its name."
+    },
+    {
+        "name": "Mobile 10",
+        "type": "Mobile Games",
+        "lvls": 20,
+        "cost": 175,
+        "star": 143,
+        "cover": 0,
+        "is_star": true,
+        "des": "Guess the newer mobile game from the image! Tap the letters below to spell its name."
+    },
+    {
+        "name": "Mobile 11",
+        "type": "Mobile Games",
+        "lvls": 20,
+        "cost": 175,
+        "star": 160,
+        "cover": 0,
+        "is_star": true,
+        "des": "Guess the newer mobile game from the image! Tap the letters below to spell its name."
+    },
+    {
+        "name": "Mobile 12",
+        "type": "Mobile Games",
+        "lvls": 20,
+        "cost": 175,
+        "star": 177,
+        "cover": 0,
+        "is_star": true,
+        "des": "Guess the newer mobile game from the image! Tap the letters below to spell its name."
+    },
+    {
+        "name": "Mobile 13",
+        "type": "Mobile Games",
+        "lvls": 20,
+        "cost": 175,
+        "star": 194,
+        "cover": 0,
+        "is_star": true,
+        "des": "Guess the newer mobile game from the image! Tap the letters below to spell its name."
     },
     {
         "name": "Console 1",
@@ -51,7 +138,9 @@
         "cost": 0,
         "star": 0,
         "cover": 0,
-        "is_star": true
+        "is_star": true,
+        "des": "Guess the console game from the image! Tap the letters below to spell its name.",
+        "type_des": "Iconic console titles across generations. Start with Console 1 (free)!"
     },
     {
         "name": "Console 2",
@@ -60,7 +149,8 @@
         "cost": 150,
         "star": 38,
         "cover": 0,
-        "is_star": true
+        "is_star": true,
+        "des": "Guess the console game from the image! Tap the letters below to spell its name."
     },
     {
         "name": "Console 3",
@@ -69,7 +159,8 @@
         "cost": 150,
         "star": 53,
         "cover": 0,
-        "is_star": true
+        "is_star": true,
+        "des": "Guess the console game from the image! Tap the letters below to spell its name."
     },
     {
         "name": "Console 4",
@@ -78,7 +169,8 @@
         "cost": 150,
         "star": 63,
         "cover": 0,
-        "is_star": true
+        "is_star": true,
+        "des": "Guess the console game from the image! Tap the letters below to spell its name."
     },
     {
         "name": "Console 5",
@@ -87,7 +179,8 @@
         "cost": 175,
         "star": 68,
         "cover": 0,
-        "is_star": true
+        "is_star": true,
+        "des": "Guess the console game from the image! Tap the letters below to spell its name."
     },
     {
         "name": "Console 6",
@@ -96,7 +189,8 @@
         "cost": 175,
         "star": 80,
         "cover": 0,
-        "is_star": true
+        "is_star": true,
+        "des": "Guess the console game from the image! Tap the letters below to spell its name."
     },
     {
         "name": "Console 7",
@@ -105,7 +199,8 @@
         "cost": 175,
         "star": 98,
         "cover": 0,
-        "is_star": true
+        "is_star": true,
+        "des": "Guess the console game from the image! Tap the letters below to spell its name."
     },
     {
         "name": "Retro 1",
@@ -114,7 +209,9 @@
         "cost": 0,
         "star": 0,
         "cover": 0,
-        "is_star": true
+        "is_star": true,
+        "des": "Guess the classic retro game from the image! Tap the letters below to spell its name.",
+        "type_des": "Nostalgic retro classics! Start with Retro 1 (free) and test your gaming history."
     },
     {
         "name": "Retro 2",
@@ -123,7 +220,8 @@
         "cost": 150,
         "star": 72,
         "cover": 0,
-        "is_star": true
+        "is_star": true,
+        "des": "Guess the classic retro game from the image! Tap the letters below to spell its name."
     },
     {
         "name": "Retro 3",
@@ -132,7 +230,8 @@
         "cost": 150,
         "star": null,
         "cover": 0,
-        "is_star": true
+        "is_star": true,
+        "des": "Guess the classic retro game from the image! Tap the letters below to spell its name."
     },
     {
         "name": "Game Reviews 1",
@@ -143,7 +242,8 @@
         "cover": 0,
         "type": "Game Reviews",
         "des": "Guess the game from its funny store review",
-        "is_star": true
+        "is_star": true,
+        "type_des": "Read player review clues and guess which video game they are describing!"
     },
     {
         "name": "Game Reviews 2",
@@ -341,7 +441,8 @@
         "cover": 0,
         "type": "Gamer Search History",
         "des": "Guess the game from the player's search history",
-        "is_star": true
+        "is_star": true,
+        "type_des": "Peek at a gamer's search history clues and figure out which game they are playing!"
     },
     {
         "name": "Gamer Search History 2",
@@ -495,7 +596,8 @@
         "cover": 0,
         "type": "Game Resumes",
         "des": "Guess the game from the character's resume",
-        "is_star": true
+        "is_star": true,
+        "type_des": "Guess the game from a character's or protagonist's fictional job resume!"
     },
     {
         "name": "Game Resumes 2",
@@ -649,7 +751,8 @@
         "cover": 0,
         "type": "Game Emojis",
         "des": "Guess the game from the emojis",
-        "is_star": true
+        "is_star": true,
+        "type_des": "Decode the emoji clues to guess the video game!"
     },
     {
         "name": "Game Emojis 2",
@@ -758,7 +861,8 @@
         "star": 0,
         "cover": 2,
         "des": "Guess the Application name by seeing the app's screenshot.",
-        "is_star": true
+        "is_star": true,
+        "type_des": "Guess popular everyday apps! Start with Social Media (free) and unlock more packs with coins."
     },
     {
         "name": "Entertainment",
